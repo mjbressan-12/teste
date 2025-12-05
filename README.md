@@ -1,3 +1,3 @@
 # teste
-analise de dados
+analise de dados...
 Estou aprendendo a usar o R.
